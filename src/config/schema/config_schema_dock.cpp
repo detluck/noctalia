@@ -37,6 +37,7 @@ namespace noctalia::config::schema {
           optionalIntField(&DockMonitorOverride::marginEdge, "margin_edge", kDockMarginEdgeRange),
           optionalBoolField(&DockMonitorOverride::shadow, "shadow"),
           optionalBoolField(&DockMonitorOverride::showRunning, "show_running"),
+          optionalBoolField(&DockMonitorOverride::showUnreadCount, "show_unread_count"),
           optionalBoolField(&DockMonitorOverride::autoHide, "auto_hide"),
           optionalBoolField(&DockMonitorOverride::smartAutoHide, "smart_auto_hide"),
           optionalIntField(
@@ -125,6 +126,7 @@ namespace noctalia::config::schema {
         field(&DockConfig::marginEdge, "margin_edge", kDockMarginEdgeRange),
         field(&DockConfig::shadow, "shadow"),
         field(&DockConfig::showRunning, "show_running"),
+        field(&DockConfig::showUnreadCount, "show_unread_count"),
         field(&DockConfig::autoHide, "auto_hide"),
         field(&DockConfig::smartAutoHide, "smart_auto_hide"),
         field(&DockConfig::autoHideRevealDelayMs, "auto_hide_reveal_delay_ms", kDockAutoHideRevealDelayMsRange),

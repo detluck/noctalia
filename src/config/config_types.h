@@ -741,6 +741,7 @@ struct DockMonitorOverride {
   std::optional<float> inactiveOpacity;
   std::optional<bool> showDots;
   std::optional<bool> showInstanceCount;
+  std::optional<bool> showUnreadCount;
   std::optional<DockLauncherPosition> launcherPosition;
   std::optional<std::string> launcherIcon;
   std::optional<std::string> launcherCustomImage;
@@ -791,6 +792,7 @@ struct DockConfig {
   bool colorizeIcons = false;
   bool showDots = false;         // show optional running window dots below app icons
   bool showInstanceCount = true; // show a badge with count when app has >1 window
+  bool showUnreadCount = true;
   DockLauncherPosition launcherPosition = DockLauncherPosition::None;
   std::string launcherIcon = "grid-dots";   // Tabler glyph name
   std::string launcherCustomImage;          // image path; overrides launcherIcon glyph when set

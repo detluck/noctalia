@@ -2485,6 +2485,10 @@
         "show-running": {
           "description": "Show running applications that are not pinned",
           "label": "Show Running"
+        },
+        "show-unread-count": {
+          "description": "Show a badge with the number of unread notifications",
+          "label": "Show Unread Count"
         }
       },
       "hooks": {

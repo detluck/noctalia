@@ -784,6 +784,9 @@ DockConfig resolveDockMonitorOverride(const DockConfig& base, const DockMonitorO
   if (override.showInstanceCount) {
     resolved.showInstanceCount = *override.showInstanceCount;
   }
+  if (override.showUnreadCount) {
+    resolved.showUnreadCount = *override.showUnreadCount;
+  }
   if (override.launcherPosition) {
     resolved.launcherPosition = *override.launcherPosition;
   }

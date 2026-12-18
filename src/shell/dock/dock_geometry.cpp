@@ -85,7 +85,7 @@ namespace shell::dock {
     }
 
     float dockHoverZoomBadgeOverhang(const DockConfig& cfg) noexcept {
-      if (!cfg.showInstanceCount) {
+      if (!cfg.showInstanceCount && !cfg.showUnreadCount) {
         return 0.0F;
       }
       const float peak = dockHoverZoomPeakScale(cfg);
