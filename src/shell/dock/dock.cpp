@@ -6,6 +6,7 @@
 #include "core/deferred_call.h"
 #include "core/log.h"
 #include "ipc/ipc_service.h"
+#include "notification/notification_manager.h"
 #include "render/scene/node.h"
 #include "shell/app_icon_colorization_settings.h"
 #include "shell/dock/dock_context_menu.h"
@@ -236,9 +237,13 @@ namespace {
 Dock::Dock() = default;
 Dock::~Dock() = default;
 
-bool Dock::initialize(CompositorPlatform& platform, ConfigService* config, RenderContext* renderContext) {
+bool Dock::initialize(
+    CompositorPlatform& platform, ConfigService* config, RenderContext* renderContext,
+    NotificationManager* notificationManager
+) {
   m_platform = &platform;
   m_config = config;
+  m_notificationManager = notificationManager;
   m_renderContext = renderContext;
 
   const auto& cfg = m_config->config().dock;

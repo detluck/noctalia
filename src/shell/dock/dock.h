@@ -19,6 +19,7 @@ struct wl_output;
 class CompositorPlatform;
 class ConfigService;
 class IpcService;
+class NotificationManager;
 class RenderContext;
 struct PointerEvent;
 struct WaylandOutput;
@@ -36,7 +37,10 @@ public:
   Dock();
   ~Dock();
 
-  bool initialize(CompositorPlatform& platform, ConfigService* config, RenderContext* renderContext);
+  bool initialize(
+      CompositorPlatform& platform, ConfigService* config, RenderContext* renderContext,
+      NotificationManager* notificationManager = nullptr
+  );
   void reload();
   // Re-resolves item icons on the existing surfaces; never recreates the layer surface.
   void onIconThemeChanged();
@@ -78,6 +82,7 @@ private:
 
   CompositorPlatform* m_platform = nullptr;
   ConfigService* m_config = nullptr;
+  NotificationManager* m_notificationManager = nullptr;
   RenderContext* m_renderContext = nullptr;
   DockConfig m_lastDockConfig{};
   AppIconSource m_lastAppIconSource = AppIconSource::DESKTOP;
